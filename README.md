@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I’m Aaron 👋
 
-<!--
-**mahogony327/mahogony327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student developer building AI-assisted full-stack platforms with Next.js.
 
-Here are some ideas to get you started:
+Current project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+THE APP TOP — a live platform exploring structured discovery + expressive systems
+
+Focus areas
+
+API integration & orchestration
+
+Authentication flows
+
+Scalable system design
+
+Deployment workflows (Vercel / Cloudflare)
+
+Live: https://www.theapptop.com/
